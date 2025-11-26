@@ -1,0 +1,11 @@
+# Ignore Node modules (Frontend)
+node_modules/
+build/
+dist/
+.env
+
+# Ignore Python junk (Backend)
+__pycache__/
+venv/
+env/
+*.pyc
