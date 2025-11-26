@@ -7,7 +7,7 @@
 
 ## 🌟 Overview
 
-QMsg is a cutting-edge quantum-safe messaging platform that leverages post-quantum cryptography to ensure secure communication even against future quantum computer attacks. Built with modern web technologies and the Kyber KEM (Key Encapsulation Mechanism), QMsg provides end-to-end encryption that remains secure in the post-quantum era.
+QMsg is a cutting-edge quantum-safe messaging platform that leverages post-quantum cryptography to ensure secure communication even against future quantum computer attacks. Built with modern web technologies and the Kyber KEM (Key Encapsulation Mechanism),QMsg provides end-to-end encryption that remains secure in the post-quantum era.
 
 ## 🔐 Key Features
 
